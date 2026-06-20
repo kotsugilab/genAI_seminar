@@ -1,0 +1,25 @@
+# PDFは管理対象外
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# データ・モデルなどの大容量ファイル
+*.ckpt
+*.pt
+*.pth
+*.h5
+
+# OS / エディタ
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
